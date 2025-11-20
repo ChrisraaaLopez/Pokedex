@@ -6,13 +6,12 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
-            darkMode: 'class', // Habilita el modo oscuro manual
+            darkMode: 'class',
             theme: {
                 extend: {
                     fontFamily: {
                         sans: ['Inter', 'sans-serif'],
                     },
-                    // Sombra de color rojo para el hover de la tarjeta
                     boxShadow: {
                         'glow-red': '0 10px 20px -5px rgba(239, 68, 68, 0.2), 0 4px 6px -2px rgba(239, 68, 68, 0.1)',
                     }
@@ -90,7 +89,7 @@
             </nav>
             
             <div class="md:hidden">
-                </div>
+            </div>
         </div>
     </header>
 
@@ -102,7 +101,7 @@
             @if(isset($currentFilter['title']))
                 Mostrando Pokémon por {{ $currentFilter['title'] }}
             @else
-                Mostrando los primeros 20 Pokémon
+                Mostrando los primeros 15 Pokémon
             @endif
         </p>
 
